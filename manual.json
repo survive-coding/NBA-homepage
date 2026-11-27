@@ -171,18 +171,18 @@
     "2026-27": [
       "6",
       "1",
-      "2",
-      "8",
-      "4",
       "7",
+      "2",
+      "4",
+      "8",
       "13",
-      "14",
-      "5",
-      "11",
-      "3",
       "12",
+      "14",
+      "9",
+      "3",
+      "5",
       "10",
-      "9"
+      "11"
     ]
   },
   "transacciones": [
@@ -464,6 +464,17 @@
         "2"
       ],
       "detalle": "Haarlem Bricklayers Assoc. gets: RJ Barrett, Daniel Gafford · #DontReachYoungBlood gets: Jalen Smith, 2nd round pick"
+    },
+    {
+      "id": "m-1795799943518",
+      "fecha": "2026-11-25",
+      "temporada": "",
+      "tipo": "traspaso",
+      "equipos": [
+        "7",
+        "9"
+      ],
+      "detalle": "Bunch of Clowns recibe: Lauri Markkanen · Hugh’s Hawks recibe: Christian Braun, Isaiah Hartenstein"
     }
   ],
   "votaciones": [
@@ -517,7 +528,7 @@
     }
   ],
   "_ayuda": "Edita solo los valores. Comas entre elementos y ninguna tras el ultimo. Fechas AAAA-MM-DD. En 'equipos' y 'clasificaciones' se usan los id de equipo. Borra los elementos de ejemplo.",
-  "actualizado": "2026-11-16",
+  "actualizado": "2026-11-27",
   "premios": {
     "reg1": {
       "importe": "55€",
