@@ -475,6 +475,17 @@
         "9"
       ],
       "detalle": "Bunch of Clowns recibe: Lauri Markkanen · Hugh’s Hawks recibe: Christian Braun, Isaiah Hartenstein"
+    },
+    {
+      "id": "m-1796664096254",
+      "fecha": "2026-12-03",
+      "temporada": "2026-27",
+      "tipo": "traspaso",
+      "equipos": [
+        "7",
+        "11"
+      ],
+      "detalle": "Bunch of Clowns recibe: Jarret Allen, Keegan Murray · Rookie Monsta! recibe: Davion Mitchell"
     }
   ],
   "votaciones": [
@@ -528,7 +539,7 @@
     }
   ],
   "_ayuda": "Edita solo los valores. Comas entre elementos y ninguna tras el ultimo. Fechas AAAA-MM-DD. En 'equipos' y 'clasificaciones' se usan los id de equipo. Borra los elementos de ejemplo.",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-07",
   "premios": {
     "reg1": {
       "importe": "55€",
