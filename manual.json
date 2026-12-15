@@ -173,15 +173,15 @@
       "6",
       "4",
       "7",
+      "14",
       "2",
+      "9",
       "12",
       "8",
-      "14",
       "13",
-      "9",
+      "11",
       "3",
       "5",
-      "11",
       "10"
     ]
   },
@@ -539,7 +539,7 @@
     }
   ],
   "_ayuda": "Edita solo los valores. Comas entre elementos y ninguna tras el ultimo. Fechas AAAA-MM-DD. En 'equipos' y 'clasificaciones' se usan los id de equipo. Borra los elementos de ejemplo.",
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-15",
   "premios": {
     "reg1": {
       "importe": "55€",
